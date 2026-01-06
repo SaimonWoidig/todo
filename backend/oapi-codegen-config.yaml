@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/oapi-codegen/oapi-codegen/v2.5.1/configuration-schema.json
+package: api
+output: pkg/api/api.go
+generate:
+  strict-server: true
+  models: true
+  server-urls: true
+  chi-server: true
+  embedded-spec: true
